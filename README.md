@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi, I'm Mohiminul Islam
 
-<!--
-**Mohiminul36/Mohiminul36** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Creative Designer | Web Designer & Developer
 
-Here are some ideas to get you started:
+I work across creative design, branding, digital marketing,
+web design, web development and IT support.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My focus is on combining visual creativity with technology
+to deliver functional, engaging digital experiences.
+
+---
+
+## Areas of Expertise
+
+- Creative & Graphic Design
+- Brand Identity & Visual Communication
+- Web Design & Development
+- WordPress & E-commerce Development
+- Digital Marketing
+- IT Support
+
+## Technologies & Tools
+
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+![Elementor](https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white)
+![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+## Featured Projects
+
+### Kenzol Bangladesh
+
+Responsive automotive lubricant e-commerce website
+developed using WordPress, Elementor and WooCommerce.
+
+[Live Website](https://kenzolbd.com) |
+[Project Portfolio](https://github.com/Mohiminul36/kenzol-bangladesh)
+
+---
+
+## Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohiminulislam/)
+
+Based in Bangladesh.
