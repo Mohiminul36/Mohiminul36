@@ -46,6 +46,14 @@ product catalogues and multi-brand presentation.
 [Live Website](https://mostafadoor.com/) |
 [Project Portfolio](https://github.com/Mohiminul36/mostafa-door)
 
+### Mostafa Pipe
+
+Corporate and product catalogue website for a pipe
+manufacturing brand in Bangladesh, featuring plumbing
+solutions, water storage products and corporate branding.
+
+[Live Website](https://mostafapipe.com/) |
+[Project Portfolio](https://github.com/Mohiminul36/mostafa-pipe)
 
 ---
 
